@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Studio | Espoo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)); }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900">
+
+    <!-- NETLIFY NAV INCLUDE -->
+    <!--#include virtual="/includes/nav.html" -->
+
+    <!-- Header / Hero Section -->
+    <header class="relative h-[80vh] w-full flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1554080353-a576cf803bda?auto=format&fit=crop&q=80&w=1920" 
+             alt="Photographer Portrait" 
+             class="absolute w-full h-full object-cover">
+        <div class="absolute inset-0 hero-gradient"></div>
+        <div class="relative z-10 text-center text-white px-4" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl font-light tracking-tighter mb-4 uppercase">Visual Storytelling</h1>
+            <p class="text-sm md:text-lg font-light tracking-[0.3em] uppercase opacity-90">Based in Espoo, Finland</p>
+        </div>
+    </header>
+
+    <!-- Gallery Selection -->
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Corporate -->
+            <a href="corporate.html" class="relative group h-[500px] overflow-hidden" data-aos="fade-up">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+                    <h2 class="text-white text-2xl font-light uppercase tracking-widest">Corporate</h2>
+                </div>
+            </a>
+            <!-- Street -->
+            <a href="street.html" class="relative group h-[500px] overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+                    <h2 class="text-white text-2xl font-light uppercase tracking-widest">Street</h2>
+                </div>
+            </a>
+            <!-- Events -->
+            <a href="party.html" class="relative group h-[500px] overflow-hidden" data-aos="fade-up">
+                <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+                    <h2 class="text-white text-2xl font-light uppercase tracking-widest">Events</h2>
+                </div>
+            </a>
+            <!-- Nature -->
+            <a href="nature.html" class="relative group h-[500px] overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+                    <h2 class="text-white text-2xl font-light uppercase tracking-widest">Nature</h2>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Form (Netlify Enabled) -->
+    <section id="contact" class="bg-zinc-100 py-24 px-6">
+        <div class="max-w-3xl mx-auto text-center" data-aos="fade-up">
+            <h2 class="text-3xl font-light uppercase tracking-widest mb-12">Inquiry & Booking</h2>
+            <form name="contact" method="POST" data-netlify="true" class="grid grid-cols-1 gap-6 text-left">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <input type="text" name="name" placeholder="Full Name" required class="p-4 bg-white border border-zinc-200 focus:outline-zinc-400">
+                    <input type="email" name="email" placeholder="Email Address" required class="p-4 bg-white border border-zinc-200 focus:outline-zinc-400">
+                </div>
+                <select name="type" class="p-4 bg-white border border-zinc-200 focus:outline-zinc-400">
+                    <option value="corporate">Corporate</option>
+                    <option value="event">Event/Party</option>
+                    <option value="street">Street/Other</option>
+                </select>
+                <textarea name="message" rows="5" placeholder="Tell me about your project..." class="p-4 bg-white border border-zinc-200 focus:outline-zinc-400"></textarea>
+                <button type="submit" class="bg-black text-white py-4 uppercase tracking-[0.2em] hover:bg-zinc-800 transition">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- NETLIFY FOOTER INCLUDE -->
+    <!--#include virtual="/includes/footer.html" -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

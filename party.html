@@ -1,0 +1,43 @@
+<!-- Save as party.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Parties | Photography Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #09090b; color: white; }
+        .lightbox:target { display: flex; }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900">
+      <!-- NETLIFY NAV INCLUDE -->
+    <!--#include virtual="/includes/nav.html" -->
+    <section class="px-4 pb-20 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2">
+            <!-- Party Images -->
+            <a href="#p1" class="group overflow-hidden" data-aos="zoom-in">
+                <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=800" class="aspect-square object-cover group-hover:scale-105 transition duration-500">
+            </a>
+            <a href="#p2" class="group overflow-hidden" data-aos="zoom-in" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=800" class="aspect-square object-cover group-hover:scale-105 transition duration-500">
+            </a>
+            <!-- Add more <a> tags here -->
+        </div>
+    </section>
+
+    <!-- Simple Lightbox -->
+    <div id="p1" class="lightbox fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4">
+        <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=1200" class="max-h-full max-w-full">
+        <a href="#" class="absolute top-10 right-10 text-4xl">&times;</a>
+    </div>
+   <!-- NETLIFY FOOTER INCLUDE -->
+    <!--#include virtual="/includes/footer.html" -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+</body>
+</html>

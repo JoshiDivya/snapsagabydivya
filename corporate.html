@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Portfolio | Photography Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Lightbox Styles */
+        #lightbox { display: none; }
+        #lightbox:target { display: flex; }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900">
+
+     <!-- NETLIFY NAV INCLUDE -->
+    <!--#include virtual="/includes/nav.html" -->
+
+    <!-- Category Header -->
+    <section class="py-16 px-6 text-center" data-aos="fade-down">
+        <h1 class="text-4xl md:text-5xl font-light uppercase tracking-[0.2em]">Corporate</h1>
+        <p class="mt-4 text-zinc-500 max-w-xl mx-auto">Professional branding, executive headshots, and corporate event coverage for modern businesses.</p>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="pb-20 px-4 max-w-[1400px] mx-auto">
+        <div class="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4">
+            
+            <!-- Photo Item 1 -->
+            <div class="break-inside-avoid" data-aos="fade-up">
+                <a href="#img1">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800" 
+                         alt="Office Interior" class="w-full hover:opacity-90 transition cursor-zoom-in shadow-sm">
+                </a>
+            </div>
+
+            <!-- Photo Item 2 -->
+            <div class="break-inside-avoid" data-aos="fade-up" data-aos-delay="100">
+                <a href="#img2">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=800" 
+                         alt="Team Meeting" class="w-full hover:opacity-90 transition cursor-zoom-in shadow-sm">
+                </a>
+            </div>
+
+            <!-- Photo Item 3 -->
+            <div class="break-inside-avoid" data-aos="fade-up" data-aos-delay="200">
+                <a href="#img3">
+                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800" 
+                         alt="Executive Portrait" class="w-full hover:opacity-90 transition cursor-zoom-in shadow-sm">
+                </a>
+            </div>
+
+            <!-- Photo Item 4 (Vertical) -->
+            <div class="break-inside-avoid" data-aos="fade-up" data-aos-delay="300">
+                <a href="#img4">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800" 
+                         alt="Speaker at Event" class="w-full hover:opacity-90 transition cursor-zoom-in shadow-sm">
+                </a>
+            </div>
+
+            <!-- Add more images here following the same structure -->
+
+        </div>
+    </section>
+
+    <!-- CSS-Only Lightbox (Simple & Fast) -->
+    <div id="img1" class="fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4 target:flex">
+        <a href="#" class="absolute inset-0 cursor-default"></a>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200" class="max-h-full max-w-full z-10">
+        <a href="#" class="absolute top-10 right-10 text-white text-4xl">&times;</a>
+    </div>
+
+    <div id="img2" class="fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4 target:flex">
+        <a href="#" class="absolute inset-0 cursor-default"></a>
+        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1200" class="max-h-full max-w-full z-10">
+        <a href="#" class="absolute top-10 right-10 text-white text-4xl">&times;</a>
+    </div>
+    
+    <!-- ... Repeat Lightbox divs for each image ID ... -->
+
+    <!-- Call to Action Footer -->
+    <section class="bg-zinc-100 py-20 text-center">
+        <h2 class="text-2xl font-light uppercase tracking-widest mb-6">Need Professional Corporate Coverage?</h2>
+        <a href="home.html#contact" class="border border-black px-10 py-4 hover:bg-black hover:text-white transition-all duration-300">GET A QUOTE</a>
+    </section>
+
+   <!-- NETLIFY FOOTER INCLUDE -->
+    <!--#include virtual="/includes/footer.html" -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+
+</body>
+</html>

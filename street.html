@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Portfolio | Photography Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .lightbox:target { display: flex; }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900">
+
+    <!-- NETLIFY NAV INCLUDE -->
+    <!--#include virtual="/includes/nav.html" -->
+
+    <section class="py-20 px-6 text-center" data-aos="fade-down">
+        <h1 class="text-4xl font-light uppercase tracking-[0.2em]">Street Life</h1>
+        <p class="mt-4 text-zinc-500 max-w-xl mx-auto">Candid moments and urban narratives captured in the wild.</p>
+    </section>
+
+    <section class="pb-24 px-4 max-w-[1400px] mx-auto">
+        <!-- Masonry Grid -->
+        <div class="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4">
+            
+            <div class="break-inside-avoid" data-aos="fade-up">
+                <a href="#img1">
+                    <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=800" class="w-full hover:opacity-80 transition cursor-zoom-in shadow-sm">
+                </a>
+            </div>
+
+            <div class="break-inside-avoid" data-aos="fade-up" data-aos-delay="100">
+                <a href="#img2">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=800" class="w-full hover:opacity-80 transition cursor-zoom-in shadow-sm">
+                </a>
+            </div>
+
+            <!-- Add more photo divs as needed -->
+
+        </div>
+    </section>
+
+    <!-- LIGHTBOX SYSTEM -->
+    <div id="img1" class="lightbox fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4">
+        <a href="#" class="absolute inset-0"></a>
+        <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=1200" class="max-h-full max-w-full z-10">
+        <a href="#" class="absolute top-10 right-10 text-white text-4xl">&times;</a>
+    </div>
+
+    <div id="img2" class="lightbox fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4">
+        <a href="#" class="absolute inset-0"></a>
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=1200" class="max-h-full max-w-full z-10">
+        <a href="#" class="absolute top-10 right-10 text-white text-4xl">&times;</a>
+    </div>
+
+    <!-- NETLIFY FOOTER INCLUDE -->
+    <!--#include virtual="/includes/footer.html" -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 800 });</script>
+</body>
+</html>
